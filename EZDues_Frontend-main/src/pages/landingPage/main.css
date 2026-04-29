@@ -1,0 +1,116 @@
+::selection {
+  background-color: rgb(163, 203, 255);
+  color: rgb(0, 0, 95);
+}
+
+.heading {
+  line-height: 1.2;
+}
+.largest {
+  font-size: clamp(3rem, 5vw, 6rem);
+  font-weight: 500;
+  color: #555c76;
+  width: 100%;
+  width: max-content;
+}
+.middle {
+  font-size: clamp(1.2rem, 2.5vw, 3rem);
+  font-weight: 700;
+  font-style: italic;
+  color: #555c76;
+  width: max-content;
+  padding-left: 7em;
+}
+.largest.bottom {
+  padding-left: 6ch;
+}
+.subheading {
+  font-size: clamp(1rem, 1.5vw, 2rem);
+  width: min(30vw, 900px);
+  text-align: center;
+  line-height: 1.2;
+}
+.card {
+  position: relative;
+  display: grid;
+  place-content: center;
+  width: 270px;
+  height: 250px;
+  text-align: center;
+  padding: 3rem;
+  border-radius: 20px;
+  background-color: rgba(255, 255, 255, 0.199);
+  margin: 1rem;
+  margin-top: 7rem;
+  color: #142151;
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+.icon {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 4rem;
+  background-color: #538ff8;
+  display: grid;
+  place-content: center;
+  height: 2.5ch;
+  width: 2.5ch;
+  border-radius: 50%;
+  /* background-color: #89b4ff; */
+}
+Button {
+  transition: 0.5s !important;
+}
+Button:hover {
+  transform: translateY(-10px);
+}
+section {
+  padding-top: 7rem !important;
+  padding-bottom: 10rem !important;
+}
+.wipe-in {
+  height: 1.2em;
+  overflow: hidden;
+  animation: wipe-in 1s ease-in-out backwards;
+}
+.fade-in {
+  animation: fade-in 1s ease-in-out backwards;
+}
+@keyframes wipe-in {
+  0% {
+    padding-top: 1.2em;
+  }
+  100% {
+    padding-top: 0;
+  }
+}
+@keyframes fade-in {
+  0% {
+    transform: translateY(1.2em);
+    opacity: 0;
+  }
+  100% {
+    transform: none;
+    opacity: 1;
+  }
+}
+@media (max-width: 500px) {
+  .heading {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+  }
+  .middle {
+    padding-left: 0;
+  }
+  .largest.bottom {
+    padding-left: 0;
+  }
+  .subheading {
+    width: 70vw;
+  }
+}
